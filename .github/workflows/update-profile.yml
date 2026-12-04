@@ -10,9 +10,11 @@ concurrency:
   cancel-in-progress: false
 jobs:
   generate:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5 (Node.js 24)
       - name: Prepare output
         run: mkdir -p generated
       - name: Generate analytics and skyline
@@ -21,7 +23,7 @@ jobs:
         run: python3 scripts/generate_stats.py
         continue-on-error: true
       - name: Generate contribution snake
-        uses: Platane/snk/svg-only@v3
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
         with:
           github_user_name: Sumant915
           outputs: |
@@ -36,8 +38,15 @@ jobs:
           set -euo pipefail
           python3 - <<'PY'
           import pathlib, xml.etree.ElementTree as ET
+          allowed = {"github-stats.svg", "leetcode-stats.svg", "contribution-3d.svg", "snake-dark.svg", "snake-light.svg"}
           for path in pathlib.Path("generated").glob("*.svg"):
-              ET.parse(path)
+              try:
+                  assert path.name in allowed and not path.is_symlink()
+                  assert path.stat().st_size < 5_000_000
+                  assert ET.parse(path).getroot().tag == "{http://www.w3.org/2000/svg}svg"
+              except (AssertionError, ET.ParseError, OSError):
+                  print(f"Skipping invalid asset: {path.name}")
+                  path.unlink()
           PY
           if ! compgen -G 'generated/*.svg' > /dev/null; then
             echo 'No valid generated assets'; exit 1
@@ -48,6 +57,8 @@ jobs:
             git fetch origin output
             git worktree add --detach /tmp/profile-output FETCH_HEAD
           else
+            status=$?
+            if [ "$status" -ne 2 ]; then exit "$status"; fi
             git worktree add --detach /tmp/profile-output HEAD
             git -C /tmp/profile-output switch --orphan output
           fi

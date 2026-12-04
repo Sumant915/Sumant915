@@ -1,0 +1,22 @@
+name: Validate profile
+on:
+  pull_request:
+    paths:
+      - README.md
+      - 'assets/**'
+      - 'scripts/**'
+      - 'tests/**'
+      - '.github/workflows/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5 (Node.js 24)
+        with:
+          persist-credentials: false
+      - run: python3 -m py_compile scripts/generate_stats.py
+      - run: python3 -m unittest discover -s tests -v

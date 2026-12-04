@@ -18,7 +18,10 @@ def request(url, payload=None, token=None):
         headers["Authorization"] = "Bearer " + token
     req = urllib.request.Request(url, data=json.dumps(payload).encode() if payload is not None else None, headers=headers)
     with urllib.request.urlopen(req, timeout=30) as res:
-        return json.load(res)
+        result = json.load(res)
+        if result.get("errors"):
+            raise ValueError("GraphQL response contains errors")
+        return result
 
 def label(x, y, value, size=20, color="#E2E8F0"):
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{color}">{html.escape(str(value))}</text>'
@@ -39,7 +42,9 @@ def github():
     c = u["contributionsCollection"]
     cal = c["contributionCalendar"]
     weeks = cal["weeks"]
-    days = [d for w in weeks for d in w["contributionDays"]]
+    days = sorted((d for w in weeks for d in w["contributionDays"]), key=lambda d: d["date"])
+    if not days:
+        raise ValueError("Empty contribution calendar")
     streak = 0
     for d in reversed(days):
         if not d["contributionCount"]:
@@ -64,7 +69,7 @@ def github():
             n=d["contributionCount"]
             k=min(4,(n.bit_length() if n else 0))
             body += f'<rect x="{30+i*14}" y="{130+y*14}" width="11" height="11" rx="2" fill="{colors[k]}"/>'
-    body += label(30,250,"Public contribution window: past year",14,"#94A3B8")
+    body += label(30,250,"Contribution window: past year (visible to workflow token)",14,"#94A3B8")
     body += label(30,280,"Languages by bytes in public repositories",16,"#C4B5FD")
     total=sum(langs.values()) or 1
     body += label(30,310,"  |  ".join(f"{n} {v/total:.1%}" for n,v in top),16)
@@ -78,8 +83,8 @@ def github():
             body+=f'<path d="M{x} {y}l14 2 -7 10 -14 -2Z" fill="#273449"/>'
             if h:
                 body+=f'<path d="M{x} {y}l14 2 v{-h}l-14 -2Z" fill="#008AA6"/><path d="M{x+14} {y+2}l-7 10 v{-h}l7 -10Z" fill="#6543B4"/><path d="M{x} {y-h}l14 2 -7 10 -14 -2Z" fill="#00D9FF"/>'
-    body+=label(30,335,"Column height: daily contributions (capped for readability)",15,"#94A3B8")
-    save("contribution-3d.svg","3D contribution skyline",body,350)
+    body+=label(30,345,"Column height: daily contributions (capped for readability)",15,"#94A3B8")
+    save("contribution-3d.svg","3D contribution skyline",body,365)
 
 def leetcode():
     q="""query($username:String!){matchedUser(username:$username){profile{ranking} submitStatsGlobal{acSubmissionNum{difficulty count}} userCalendar{ submissionCalendar }}}"""
@@ -89,8 +94,13 @@ def leetcode():
     body+=label(30,105,counts["All"],54)+label(30,132,"Problems solved",17,"#94A3B8")
     for i,(name,color) in enumerate([("Easy","#22C55E"),("Medium","#FBBF24"),("Hard","#F87171")]):
         body+=label(300+i*220,78,name,19,color)+label(300+i*220,110,counts[name],29)
-    body+=label(30,165,f'Global rank: {u["profile"]["ranking"]}',18,"#C4B5FD")
-    calendar=json.loads(u["userCalendar"]["submissionCalendar"])
+    body+=label(30,165,f'Global rank: {u["profile"].get("ranking") or "Unavailable"}',18,"#C4B5FD")
+    calendar_raw = u.get("userCalendar", {}).get("submissionCalendar")
+    if not calendar_raw:
+        body += label(30,205,"Submission activity unavailable",16,"#94A3B8")
+        save("leetcode-stats.svg","LeetCode statistics",body,240)
+        return
+    calendar=json.loads(calendar_raw)
     today=dt.datetime.now(dt.timezone.utc).date()
     for i in range(364):
         day=today-dt.timedelta(days=363-i)
