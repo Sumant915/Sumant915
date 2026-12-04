@@ -1,0 +1,59 @@
+name: Update profile visualizations
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-output
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare output
+        run: mkdir -p generated
+      - name: Generate analytics and skyline
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_stats.py
+        continue-on-error: true
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Sumant915
+          outputs: |
+            generated/snake-dark.svg?palette=github-dark&color_snake=#8B5CF6&color_dots=#161B22,#173846,#21657C,#0098B1,#00D9FF
+            generated/snake-light.svg?palette=github-light&color_snake=#8B5CF6&color_dots=#ebedf0,#b5e9f3,#67c9df,#209bb7,#007c99
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Validate and publish only changed assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib, xml.etree.ElementTree as ET
+          for path in pathlib.Path("generated").glob("*.svg"):
+              ET.parse(path)
+          PY
+          if ! compgen -G 'generated/*.svg' > /dev/null; then
+            echo 'No valid generated assets'; exit 1
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if git ls-remote --exit-code --heads origin output >/dev/null; then
+            git fetch origin output
+            git worktree add --detach /tmp/profile-output FETCH_HEAD
+          else
+            git worktree add --detach /tmp/profile-output HEAD
+            git -C /tmp/profile-output switch --orphan output
+          fi
+          cp generated/*.svg /tmp/profile-output/
+          cd /tmp/profile-output
+          git add -- '*.svg'
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'chore: refresh profile visualizations'
+          git push origin HEAD:output

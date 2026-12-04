@@ -1,269 +1,111 @@
 <div align="center">
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                     HERO SECTION                          -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+<img src="assets/banners/hero.svg" width="100%" alt="Sumantra Singh — aspiring AI/ML engineer, EPAM CoE Team Binary"/>
 
-<img width="100%" src="https://raw.githubusercontent.com/Sumant915/Sumant915/main/banner.svg" alt="Sumantra Singh — AIML Engineer & DSA Enthusiast" />
+<img src="assets/animations/typing.svg" width="85%" alt="Building intelligent AI systems; machine learning and backend development"/>
 
-<br/>
-
-<!-- Animated Typing Effect -->
-<a href="https://github.com/Sumant915">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=800&color=00F5FF&center=true&vCenter=true&width=600&lines=AIML+Engineer;DSA+Enthusiast;Building+AI+Products;Open+Source+Learner" alt="Typing SVG" />
-</a>
-
-<br/><br/>
-
-<!-- Tagline -->
-<p>
-  <img src="https://img.shields.io/badge/Building%20intelligent%20systems%20and%20scalable%20applications-0f0c29?style=for-the-badge&labelColor=0f0c29&color=302b63&logo=sparkles&logoColor=00f5ff" alt="tagline"/>
-</p>
-
-<br/>
-
-<!-- Quick Badges -->
-<p>
-  <img src="https://img.shields.io/badge/Focus-AI%20%2F%20ML-00f5ff?style=flat-square&labelColor=0d1117&color=00f5ff" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Passion-DSA%20%26%20Problem%20Solving-a78bfa?style=flat-square&labelColor=0d1117&color=a78bfa" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Web-HTML%20%7C%20CSS%20%7C%20JS-06b6d4?style=flat-square&labelColor=0d1117&color=06b6d4" />
-</p>
+[LinkedIn](https://www.linkedin.com/in/sumantra-singh-a85956317/) · [LeetCode](https://leetcode.com/u/sumant915_singh/) · [Email](mailto:singhsumantra920@gmail.com) · [GitHub](https://github.com/Sumant915)
 
 </div>
 
----
+## 01 / About me
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                     ABOUT ME                              -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-### `{ About Me }`
-
-</div>
-
-<br/>
-
-```yaml
-name        : Sumantra Singh
-role        : AIML Student · DSA Enthusiast
-location    : India 🇮🇳
-education   : B.Tech — Artificial Intelligence & Machine Learning
-
-current_focus:
-  - Exploring Machine Learning & AI applications
-  - Mastering Data Structures & Algorithms
-  - Building projects with Python & Web Technologies
-
-learning:
-  - Advanced Machine Learning & Deep Learning
-  - Competitive Programming
-  - Data Visualization & Analysis
-
-philosophy  : "Consistency compounds. Build every day."
+```text
+$ whoami
+  Third-year B.Tech CSE (AI & ML) undergraduate | LNCT Bhopal
+$ current_project
+  FreightIQ — EPAM Center of Excellence | Team Binary
+$ tech_stack
+  Python · C++ · SQL · LightGBM · FastAPI · FAISS · Docker
+$ interests
+  Machine learning, backend systems, data engineering and DSA
+$ currently_learning
+  MLOps, optimization and system architecture
+$ mission
+  Build intelligent systems that turn data into decisions.
 ```
 
-<br/>
+## 02 / Selected engineering projects
 
----
+<a href="https://github.com/sambhaviparmar-boop/team-binary"><img src="assets/projects/freightiq.svg" width="100%" alt="FreightIQ: Probabilistic freight forecasting"/></a>
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                    TECH STACK                             -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+**[FreightIQ](https://github.com/sambhaviparmar-boop/team-binary)** — Probabilistic freight forecasting. 21,912 synthetic observations | 12 scenarios. Forecasting implemented; acceptance pending.
 
-<div align="center">
+<a href="https://github.com/Sumant915/Insaurence-Project"><img src="assets/projects/renewaliq.svg" width="100%" alt="RenewalIQ: Insurance renewal and incentive optimization"/></a>
 
-### `{ Tech Stack }`
+**[RenewalIQ](https://github.com/Sumant915/Insaurence-Project)** — Insurance renewal and incentive optimization. Probability prediction + bulk Excel reports. Application implemented.
 
-<br/>
+<a href="https://github.com/Sumant915/StudyMateAI"><img src="assets/projects/studymate.svg" width="100%" alt="StudyMate AI: Textbook-grounded RAG assistant"/></a>
 
-**Languages & Core**
+**[StudyMate AI](https://github.com/Sumant915/StudyMateAI)** — Textbook-grounded RAG assistant. Semantic retrieval and source references. Q&A implemented; partial corpus.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,python,javascript,html,css&theme=dark" />
-</p>
+<a href="https://github.com/Sumant915/AI-Retail-Analytics-Platform"><img src="assets/projects/retail-analytics.svg" width="100%" alt="AI Retail Analytics: Retail sales prediction"/></a>
 
-<br/>
+**[AI Retail Analytics](https://github.com/Sumant915/AI-Retail-Analytics-Platform)** — Retail sales prediction. Rossmann dataset: 1,115 stores. Local application.
 
-**AI / Data Science**
+<a href="https://github.com/Sumant915/cyber"><img src="assets/projects/zero-trust.svg" width="100%" alt="Zero Trust Architecture: Risk-based authorization research prototype"/></a>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,opencv&theme=dark" />
-  &nbsp;
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Matplotlib-0C2D48?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Seaborn-3A7CA5?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-</p>
+**[Zero Trust Architecture](https://github.com/Sumant915/cyber)** — Risk-based authorization research prototype. Policy evaluation and audit logging. Research prototype.
 
-<br/>
+<details>
+<summary>FreightIQ — evaluation and scope</summary>
 
-**Tools & DevOps**
+- Q10/Q50/Q90 forecasts at 30 and 60 days; experimental 1–60-day candidate.
+- Experimental day-30 2025 holdout MAPE: 5.50%; walk-forward day-30 sample-weighted MAPE: 7.57%.
+- Synthetic research data only; not evidence of real-market accuracy. Formal Sprint 2 acceptance pending.
+- Vessel optimization and dashboard are in development.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark" />
-</p>
+</details>
 
-</div>
+<details>
+<summary>RenewalIQ — implementation details</summary>
 
-<br/>
+FastAPI endpoints provide individual and bulk renewal probabilities, expected-revenue calculations and incentive recommendations using an assumed response function. [Documented demo](https://insaurence-project-1.onrender.com/) (availability not verified).
 
----
+</details>
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                   GITHUB STATS                            -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+## 03 / Technology arsenal
 
-<div align="center">
+| Discipline | Technologies |
+| :-- | :-- |
+| Programming | Python · C++ · SQL · JavaScript |
+| ML | Scikit-learn · LightGBM · XGBoost · Random Forest · Quantile regression |
+| Generative AI | RAG · FAISS · LangChain · Sentence Transformers |
+| Data science | Pandas · NumPy · Matplotlib · Seaborn · Power BI |
+| Backend | FastAPI · REST APIs · Uvicorn |
+| Databases | PostgreSQL · TimescaleDB · MySQL · SQLite |
+| Developer tools | Docker · Git · GitHub · Jupyter · VS Code |
 
-### `{ GitHub Stats }`
+<img src="https://skillicons.dev/icons?i=python,cpp,js,sklearn,fastapi,postgres,mysql,docker,git,github,vscode&amp;theme=dark" alt="Selected technology icons" width="90%"/>
 
-<br/>
+## 04 / Engineering activity
 
-<a href="https://github.com/Sumant915">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sumant915&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5ff&icon_color=a78bfa&text_color=cdd6f4&include_all_commits=true&count_private=true" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/Sumant915">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sumant915&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00f5ff&text_color=cdd6f4&langs_count=6" />
-</a>
+[GitHub contributions and achievements](https://github.com/Sumant915) · [Repositories](https://github.com/Sumant915?tab=repositories)
 
-<br/><br/>
+Dynamic cards are generated daily after the initial workflow run.
 
-<a href="https://github.com/Sumant915">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=Sumant915&theme=tokyonight&hide_border=true&background=0d1117&stroke=00f5ff&ring=a78bfa&fire=00f5ff&currStreakLabel=a78bfa&sideLabels=cdd6f4&currStreakNum=ffffff&sideNums=cdd6f4&dates=6c7086" />
-</a>
+<img src="https://raw.githubusercontent.com/Sumant915/Sumant915/output/github-stats.svg" alt="GitHub activity dashboard — available after initial generation" width="100%"/>
 
-</div>
+## 05 / Problem solving
 
-<br/>
+[LeetCode — sumant915_singh](https://leetcode.com/u/sumant915_singh/) · 430+ solved (self-reported milestone)
 
----
+<img src="https://raw.githubusercontent.com/Sumant915/Sumant915/output/leetcode-stats.svg" alt="LeetCode statistics — available after initial generation" width="100%"/>
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                CONTRIBUTION GRAPH                         -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-### `{ Contribution Activity }`
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sumant915&bg_color=0d1117&color=00f5ff&line=a78bfa&point=00f5ff&area=true&area_color=302b63&hide_border=true" width="90%" />
-
-<br/><br/>
+## 06 / Contribution visualizations
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sumant915/Sumant915/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sumant915/Sumant915/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution Snake" src="https://raw.githubusercontent.com/Sumant915/Sumant915/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sumant915/Sumant915/output/snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sumant915/Sumant915/output/snake-light.svg"/>
+  <img src="https://raw.githubusercontent.com/Sumant915/Sumant915/output/snake-dark.svg" alt="Animated contribution snake — available after initial generation" width="100%"/>
 </picture>
 
-</div>
+<img src="https://raw.githubusercontent.com/Sumant915/Sumant915/output/contribution-3d.svg" alt="3D contribution skyline — available after initial generation" width="100%"/>
 
-<br/>
+## 07 / Connect
 
----
+Open to internships, collaborations and open-source contributions in AI/ML and backend engineering.
 
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                  CODING PROFILES                          -->
-<!-- ═══════════════════════════════════════════════════════════ -->
+[LinkedIn](https://www.linkedin.com/in/sumantra-singh-a85956317/) · [Email](mailto:singhsumantra920@gmail.com)
 
-<div align="center">
-
-### `{ Coding Profiles }`
-
-<br/>
-
-<a href="https://leetcode.com/u/sumant915_singh/" target="_blank">
-  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-&nbsp;
-<a href="https://www.linkedin.com/in/sumantra-singh-a85956317?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://github.com/Sumant915" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-ffffff?style=for-the-badge&logo=github&logoColor=black" />
-</a>
-&nbsp;
-<a href="mailto:singhsumantra920@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</div>
-
-<br/>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--              ACHIEVEMENTS & TROPHIES                      -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-### `{ Achievements }`
-
-<br/>
-
-<a href="https://github.com/Sumant915">
-  <img width="80%" src="https://github-profile-trophy.vercel.app/?username=Sumant915&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=6" />
-</a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=Sumant915&style=for-the-badge&color=00f5ff&label=PROFILE+VIEWS&labelColor=0d1117" />
-
-</div>
-
-<br/>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                  CONNECT SECTION                          -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-### `{ Let's Connect }`
-
-<br/>
-
-<p>Open to <strong>internships</strong>, <strong>collaborations</strong>, and <strong>open-source contributions</strong>.</p>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/sumantra-singh-a85956317?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-&nbsp;&nbsp;
-<a href="mailto:singhsumantra920@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-singhsumantra920-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-&nbsp;&nbsp;
-<a href="https://github.com/Sumant915" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-Sumant915-ffffff?style=for-the-badge&logo=github&logoColor=black" />
-</a>
-
-</div>
-
-<br/>
-
----
-
-<!-- ═══════════════════════════════════════════════════════════ -->
-<!--                      FOOTER                               -->
-<!-- ═══════════════════════════════════════════════════════════ -->
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer&text=Building%20the%20future%2C%20one%20commit%20at%20a%20time.&fontSize=14&fontColor=6c7086&fontAlignY=65&animation=fadeIn" />
-
-</div>
+<img src="assets/banners/footer.svg" width="100%" alt="Learn. Build. Optimize."/>
