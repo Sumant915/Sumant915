@@ -89,7 +89,7 @@ Dynamic cards are generated daily after the initial workflow run. Statistics cov
 
 ## 05 / Problem solving
 
-[LeetCode — sumant915_singh](https://leetcode.com/u/sumant915_singh/) · 430+ solved (self-reported milestone)
+[LeetCode — sumant915_singh](https://leetcode.com/u/sumant915_singh/) · Live solved count and difficulty breakdown below
 
 <img src="https://raw.githubusercontent.com/Sumant915/Sumant915/output/leetcode-stats.svg" alt="LeetCode statistics — available after initial generation" width="100%"/>
 
