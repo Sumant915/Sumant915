@@ -12,13 +12,15 @@
 
 ```text
 $ whoami
-  Third-year B.Tech CSE (AI & ML) undergraduate | LNCT Bhopal
+  Third-year B.Tech CSE (AI & ML) undergraduate
+  LNCT Bhopal
 $ current_project
   FreightIQ — EPAM Center of Excellence | Team Binary
 $ tech_stack
   Python · C++ · SQL · LightGBM · FastAPI · FAISS · Docker
 $ interests
-  Machine learning, backend systems, data engineering and DSA
+  Machine learning, backend systems,
+  data engineering and DSA
 $ currently_learning
   MLOps, optimization and system architecture
 $ mission
@@ -69,20 +71,19 @@ FastAPI endpoints provide individual and bulk renewal probabilities, expected-re
 | Discipline | Technologies |
 | :-- | :-- |
 | Programming | Python · C++ · SQL · JavaScript |
-| ML | Scikit-learn · LightGBM · XGBoost · Random Forest · Quantile regression |
+| ML | Scikit-learn · LightGBM · XGBoost · Quantile regression |
 | Generative AI | RAG · FAISS · LangChain · Sentence Transformers |
 | Data science | Pandas · NumPy · Matplotlib · Seaborn · Power BI |
 | Backend | FastAPI · REST APIs · Uvicorn |
 | Databases | PostgreSQL · TimescaleDB · MySQL · SQLite |
 | Developer tools | Docker · Git · GitHub · Jupyter · VS Code |
 
-<img src="https://skillicons.dev/icons?i=python,cpp,js,sklearn,fastapi,postgres,mysql,docker,git,github,vscode&amp;theme=dark" alt="Selected technology icons" width="90%"/>
 
 ## 04 / Engineering activity
 
 [GitHub contributions and achievements](https://github.com/Sumant915) · [Repositories](https://github.com/Sumant915?tab=repositories)
 
-Dynamic cards are generated daily after the initial workflow run.
+Dynamic cards are generated daily after the initial workflow run. Statistics cover the contribution window visible to the workflow token.
 
 <img src="https://raw.githubusercontent.com/Sumant915/Sumant915/output/github-stats.svg" alt="GitHub activity dashboard — available after initial generation" width="100%"/>
 
