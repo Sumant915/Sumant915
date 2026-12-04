@@ -74,11 +74,11 @@ def github():
         for d in w["contributionDays"]:
             j=(dt.date.fromisoformat(d["date"]).weekday()+1)%7
             n=d["contributionCount"]
-            x=80+i*15-j*7; y=105+i*2+j*10; h=min(110,n*5)
+            x=80+i*15-j*7; y=145+i*1.7+j*10; h=min(100,n*5)
             body+=f'<path d="M{x} {y}l14 2 -7 10 -14 -2Z" fill="#273449"/>'
             if h:
                 body+=f'<path d="M{x} {y}l14 2 v{-h}l-14 -2Z" fill="#008AA6"/><path d="M{x+14} {y+2}l-7 10 v{-h}l7 -10Z" fill="#6543B4"/><path d="M{x} {y-h}l14 2 -7 10 -14 -2Z" fill="#00D9FF"/>'
-    body+=label(30,325,"Column height: daily contributions (capped for readability)",15,"#94A3B8")
+    body+=label(30,335,"Column height: daily contributions (capped for readability)",15,"#94A3B8")
     save("contribution-3d.svg","3D contribution skyline",body,350)
 
 def leetcode():
